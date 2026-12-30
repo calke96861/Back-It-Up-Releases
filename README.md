@@ -1,8 +1,32 @@
 <p align="center"><a href="https://calke96861.github.io/Back-It-Up-Releases/"><img src="media/waterfront.jpg" width="320" alt="Back It Up! Open the animated waterfront"></a></p>
 
-**Everybody’s an expert until it’s their turn.** Back a vintage pickup and a red runabout down a Florida boat ramp. Get both trailer wheels into the green, hold still for one second, and watch the boat float free.
+**Everybody’s an expert until it’s their turn.** Launch a red runabout at a Florida boat ramp or back a black-and-gold semi into Bay 17. Both rigs and all twelve courses come in one game.
 
-[Hear Dockside Drift](https://calke96861.github.io/Back-It-Up-Releases/media/Dockside-Drift.mp3) · [See the animated waterfront](https://calke96861.github.io/Back-It-Up-Releases/) · [Watch the launch](https://calke96861.github.io/Back-It-Up-Releases/#launch) · [Release notes](https://github.com/calke96861/Back-It-Up-Releases/releases/tag/v0.2.2)
+[Hear Dockside Drift](https://calke96861.github.io/Back-It-Up-Releases/media/Dockside-Drift.mp3) · [See the animated waterfront](https://calke96861.github.io/Back-It-Up-Releases/) · [Watch the launch](https://calke96861.github.io/Back-It-Up-Releases/#launch) · [Release notes](https://github.com/calke96861/Back-It-Up-Releases/releases/tag/v0.3.0)
+
+## Mobile playtest · 0.3.0
+
+- **[Android APK](https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.3.0/BackItUp-0.3.0-arm64.apk)** · Android 8 or later, ARM64. Debug-signed for playtesting. Open the downloaded file on your phone to install it.
+- **[Unsigned iPhone IPA](https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.3.0/BackItUp-0.3.0-unsigned.ipa)** · iOS 16 or later, ARM64. You must sign and provision the app for your device before installing. Safari cannot install this file directly.
+
+Early build. Physical phone testing is pending. [Verify the downloads with SHA-256](https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.3.0/SHA256SUMS.txt).
+
+<p align="center">
+<a href="https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.3.0/BackItUp-0.3.0-arm64.apk"><img src="mobile-apk.svg" width="46%" alt="Download Android APK"></a>
+<a href="https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.3.0/BackItUp-0.3.0-unsigned.ipa"><img src="mobile-ipa.svg" width="46%" alt="Download unsigned iPhone IPA"></a>
+</p>
+
+## Midnight Freight
+
+<p align="center">
+<a href="https://calke96861.github.io/Back-It-Up-Releases/#freight"><img src="media/Start10.png" width="28%" alt="Night Run Express turning across the yard"></a>
+<a href="https://calke96861.github.io/Back-It-Up-Releases/#freight"><img src="media/Rain.png" width="28%" alt="Forklift crossing in heavy rain"></a>
+<a href="https://calke96861.github.io/Back-It-Up-Releases/#freight"><img src="media/Hero.png" width="28%" alt="Black-and-gold tractor at Bay 17"></a>
+</p>
+
+**[▶ Watch Graveyard Shift · 22 seconds](https://calke96861.github.io/Back-It-Up-Releases/#freight)** · [Night Shift](https://calke96861.github.io/Back-It-Up-Releases/media/NightShift.mp3) · [Night Run](https://calke96861.github.io/Back-It-Up-Releases/media/NightRun.mp3)
+
+Six deliveries take you from a straight back-in to a blindside turn and a forklift crossing in heavy rain. Keep the trailer inside the amber lines, within 4° of straight and within 40 cm of the dock. Hold still for one second.
 
 ## How to play on a plank trainer
 
@@ -20,19 +44,7 @@ Lay the phone flat, screen up, in the recessed slot between the grips. The pictu
 
 [Explore the controls](https://calke96861.github.io/Back-It-Up-Releases/#play) · [Check your equipment](BALANCE-TRAINER-COMPATIBILITY.md)
 
-## Mobile playtest · 0.2.2
-
-- **[Android APK](https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.2.2/BackItUp-0.2.2-arm64.apk)** · Android 8 or later, ARM64. Debug-signed for playtesting. Open the downloaded file on your phone to install it.
-- **[Unsigned iPhone IPA](https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.2.2/BackItUp-0.2.2-unsigned.ipa)** · iOS 16 or later, ARM64. You must sign and provision the app for your device before installing. Safari cannot install this file directly.
-
-Early build. Physical phone testing is pending. [Verify the downloads with SHA-256](https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.2.2/SHA256SUMS.txt).
-
-<p align="center">
-<a href="https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.2.2/BackItUp-0.2.2-arm64.apk"><img src="mobile-apk.svg" width="46%" alt="Download Android APK"></a>
-<a href="https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.2.2/BackItUp-0.2.2-unsigned.ipa"><img src="mobile-ipa.svg" width="46%" alt="Download unsigned iPhone IPA"></a>
-</p>
-
-## New in this build
+## Florida Boat Ramp
 
 **Choose one of six ramps.** Start with a straight 6 m run or try the 26 m Florida Man Championship. Watch for passing boats and a row of locals in golf carts as the ramps get longer and the turns get tighter.
 
@@ -56,7 +68,7 @@ Early build. Physical phone testing is pending. [Verify the downloads with SHA-2
 
 **[▶ Meet the marina · 12 seconds](https://calke96861.github.io/Back-It-Up-Releases/#dockside)** · **[▶ Back down the ramp and launch · 10 seconds](https://calke96861.github.io/Back-It-Up-Releases/#launch)**
 
-Both clips show scripted gameplay from the Mac build with game audio.
+The marina clips show scripted gameplay from the Mac build with game audio.
 
 ## Take a turn
 

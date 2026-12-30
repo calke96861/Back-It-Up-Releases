@@ -32,7 +32,7 @@
 (() => {
   const song = document.querySelector('.soundtrack audio');
   const toggle = song.nextElementSibling;
-  const clips = Array.from(document.querySelectorAll('.films video'));
+  const clips = Array.from(document.querySelectorAll('.films video, #freight video'));
   let requested = false;
   function display() {
     toggle.textContent = requested ? 'Ⅱ Pause music' : '▶ Play music';
