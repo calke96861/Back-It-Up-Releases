@@ -2,18 +2,18 @@
 
 **Everybody’s an expert until it’s their turn.** Launch a red runabout at a Florida boat ramp or back a black-and-gold semi into Bay 17. Both rigs and all twelve courses come in one game.
 
-[Hear Dockside Drift](https://calke96861.github.io/Back-It-Up-Releases/media/Dockside-Drift.mp3) · [Watch the two-rig intro](https://calke96861.github.io/Back-It-Up-Releases/) · [Watch the launch](https://calke96861.github.io/Back-It-Up-Releases/#launch) · [Release notes](https://github.com/calke96861/Back-It-Up-Releases/releases/tag/v0.3.1)
+[Hear Dockside Drift](https://calke96861.github.io/Back-It-Up-Releases/media/Dockside-Drift.mp3) · [Watch the two-rig intro](https://calke96861.github.io/Back-It-Up-Releases/) · [Watch the launch](https://calke96861.github.io/Back-It-Up-Releases/#launch) · [Release notes](https://github.com/calke96861/Back-It-Up-Releases/releases/tag/v0.3.2)
 
-## Mobile playtest · 0.3.1
+## Mobile playtest · 0.3.2
 
-- **[Android APK](https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.3.1/BackItUp-0.3.1-arm64.apk)** · Android 8 or later, ARM64. Debug-signed for playtesting. Open the downloaded file on your phone to install it.
-- **[Unsigned iPhone IPA](https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.3.1/BackItUp-0.3.1-unsigned.ipa)** · iOS 16 or later, ARM64. You must sign and provision the app for your device before installing. Safari cannot install this file directly.
+- **[Android APK](https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.3.2/BackItUp-0.3.2-arm64.apk)** · Android 8 or later, ARM64. Debug-signed for playtesting. Open the downloaded file on your phone to install it.
+- **[Unsigned iPhone IPA](https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.3.2/BackItUp-0.3.2-unsigned.ipa)** · iOS 16 or later, ARM64. You must sign and provision the app for your device before installing. Safari cannot install this file directly.
 
-Early build. Physical phone testing is pending. [Verify the downloads with SHA-256](https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.3.1/SHA256SUMS.txt).
+This build updates mobile menu taps and adds windblown rain and puddle ripples to Graveyard Shift. Physical phone testing is pending. [Verify the downloads with SHA-256](https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.3.2/SHA256SUMS.txt).
 
 <p align="center">
-<a href="https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.3.1/BackItUp-0.3.1-arm64.apk"><img src="mobile-apk.svg" width="46%" alt="Download Android APK"></a>
-<a href="https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.3.1/BackItUp-0.3.1-unsigned.ipa"><img src="mobile-ipa.svg" width="46%" alt="Download unsigned iPhone IPA"></a>
+<a href="https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.3.2/BackItUp-0.3.2-arm64.apk"><img src="mobile-apk.svg" width="46%" alt="Download Android APK"></a>
+<a href="https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.3.2/BackItUp-0.3.2-unsigned.ipa"><img src="mobile-ipa.svg" width="46%" alt="Download unsigned iPhone IPA"></a>
 </p>
 
 ## Midnight Freight
