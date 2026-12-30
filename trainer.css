@@ -67,7 +67,7 @@ header .home b{display:block;max-width:none}
 }
 @media(prefers-reduced-motion:reduce){.deck,.wheel,.edgs-links .edgs-game img{transition:none}}
 .setup{display:flex;align-items:center;gap:20px;max-width:1000px}
-.inset{flex:none;width:200px;aspect-ratio:1.65;background:url(art/plank.webp) 86% 47% / 312% auto;border-radius:14px}
+.inset{flex:none;width:200px;aspect-ratio:1.65;background:url(art/flat-slot.webp) 89% 57% / 312% auto;border-radius:14px}
 .dial{position:relative}
 .dial em{position:absolute;inset:0;display:grid;place-items:center;font:bold 1rem system-ui;color:#062c30}
 [data-active=forward] .wheel,[data-active=back] .wheel{transform:none}

@@ -4,12 +4,12 @@ Applies to the [0.2.1 mobile playtest](https://github.com/calke96861/Back-It-Up-
 
 ## Current behavior and evidence
 
-Reviewed the 0.2.1 Unity source at revision `986f27e`. The Android and iPhone builds can use a gravity sensor when available. The web player uses touch or keyboard. Keep the phone in portrait orientation, facing the player and secured to the moving platform. A phone on a nearby table cannot measure deck movement. The player watches the phone. External mirroring depends on the device and has not been tested.
+Reviewed the 0.2.1 Unity source at revision `986f27e`. The Android and iPhone builds can use a gravity sensor when available. The web player uses touch or keyboard. The pictured trainer has a recessed slot for either portrait or landscape placement. Both 0.2.1 mobile builds specify portrait in their build settings. Lay the phone flat and secure in the slot, screen up, with the top edge away from you. A phone on a nearby table cannot measure deck movement. The player watches the phone. External mirroring depends on the device and has not been tested.
 
 | Intended movement | Software response | Evidence and open checks |
 | --- | --- | --- |
 | Left / right | Negative / positive steering input | RampGame.Read and Motion.Angles use the gravity X component. Rig.Tick steers the pickup. When reversing from straight, the trailer initially swings opposite the steering input. Check each side in both gears. |
-| Forward / backward | Negative drive moves forward, positive reverses | RampControls prompts a backward lean for reverse. Motion.Angles measures pitch from gravity Y and negative Z. RampGame passes the change from neutral directly into Rig.Tick. A phone tipping its top edge down may produce positive pitch and reverse when the player expects forward. Verify sign and axis isolation on each cradle. |
+| Forward / backward | Negative drive moves forward, positive reverses | RampControls prompts a backward lean for reverse. Motion.Angles measures pitch from gravity Y and negative Z. RampGame passes the change from neutral directly into Rig.Tick. A phone tipping its top edge down may produce positive pitch and reverse when the player expects forward. Verify sign and axis isolation on each mount. |
 | Return to center | Brake, then hold | Motion.Filter clears neutral demand immediately. Rig.Tick decelerates before stopping. Hold both wheels in green within 10 degrees for one second. Hold the opposite gear request for half a second after stopping to change direction. |
 
 If the actual response differs, switch to touch. Drag down for reverse, up for forward and sideways to steer. Lift to brake.
@@ -31,7 +31,7 @@ These are design assessments of equipment types, not brand endorsements. Expecte
 
 | Type | Status | Basis and outstanding check |
 | --- | --- | --- |
-| Inflatable half-dome forearm trainer | Expected Compatibility | Reference design has pads, two grips and a central cradle. Verify retention, tilt signs and repeatable neutral. |
+| Inflatable half-dome forearm trainer | Expected Compatibility | Reference design has pads, two grips and a central recessed slot. Verify retention, tilt signs and repeatable neutral. |
 | Multidirectional core trainer | Expected Compatibility | For two-axis models with integrated mounts, confirm full response within comfortable travel. |
 | Circular wobble board | Requires Additional Testing | Check permitted use, mounting clearance, rotation and drift. |
 | Single-axis rocker plank board | Planned Support | Requires a simplified drive mode. No release date is committed. |
