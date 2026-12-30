@@ -6,17 +6,17 @@
 
 ## How to play on a plank trainer
 
-[![Concept art of a forearm plank trainer with the phone secured between the grips and the player looking down at the game](art/flat-slot.webp)](https://calke96861.github.io/Back-It-Up-Releases/#play)
+[![Concept art of a forearm plank trainer with the phone secured between the grips and the player looking down at the game](art/marina-side.webp)](https://calke96861.github.io/Back-It-Up-Releases/#play)
 
 **Full setup · Side view**
+
+![Player’s view of the phone secured flat in the slot showing Back It Up! concept gameplay](art/marina-overhead.webp)
+
+**Player’s view · Flat phone slot**
 
 **THINK YOU CAN BACK IT UP?** Now try it while holding a plank.
 
 Lay the phone flat, screen up, in the recessed slot between the grips. The pictured trainer accommodates either orientation. Use portrait for this build and check that the phone stays secure. Calibrate at a comfortable center, then check each direction in Practice. Physical trainer testing is pending. Play directly on the mounted phone.
-
-![Player’s view of the phone secured flat in the slot showing Back It Up! concept gameplay](art/player-view.webp)
-
-**Player’s view · Flat phone slot**
 
 [Explore the controls](https://calke96861.github.io/Back-It-Up-Releases/#play) · [Check your equipment](BALANCE-TRAINER-COMPATIBILITY.md)
 
