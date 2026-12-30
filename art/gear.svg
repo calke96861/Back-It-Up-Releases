@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120">
+<defs>
+ <linearGradient id="rubber"><stop stop-color="#a3bdc4"/><stop offset=".46" stop-color="#647e8e"/><stop offset="1" stop-color="#23394b"/></linearGradient>
+ <linearGradient id="ink" x2="0" y2="1"><stop stop-color="#436078"/><stop offset="1" stop-color="#0b2634"/></linearGradient>
+ <linearGradient id="glass" x2=".4" y2="1"><stop stop-color="#93f9ea"/><stop offset="1" stop-color="#119eac"/></linearGradient>
+ <g id="deck">
+  <ellipse cx="80" cy="72" rx="69" ry="28" fill="currentColor"/>
+  <ellipse cx="80" cy="66" rx="69" ry="28" fill="currentColor" stroke="#082a38" stroke-width="2"/>
+  <ellipse cx="80" cy="66" rx="66" ry="25" fill="white" opacity=".23"/>
+ </g>
+ <g id="pads" fill="url(#ink)" stroke="#092936" stroke-width="2">
+  <path d="M27 73L44 59Q48 56 61 59L68 63L59 83Q49 88 30 81Z"/>
+  <path d="M133 73L116 59Q112 56 99 59L92 63L101 83Q111 88 130 81Z"/>
+  <rect x="46" y="23" width="10" height="34" rx="5"/><rect x="104" y="23" width="10" height="34" rx="5"/>
+  <path stroke="#9cb7bb" d="M49 28v19m58-19v19"/>
+ </g>
+ <g id="mobile">
+  <rect x="67" y="10" width="26" height="48" rx="5" fill="#071e2e" stroke="#749aa6" stroke-width="1.5"/>
+  <rect x="70" y="14" width="20" height="39" rx="2" fill="url(#glass)"/>
+  <path fill="#ffe9b7" d="M72 53l3-27h10l3 27Z"/><path fill="#e04b34" d="M76 28h8l-1 7-3 4-3-4Z"/><rect x="76" y="40" width="8" height="10" fill="#08817e" rx="2"/>
+ </g>
+ <g id="holder" fill="url(#ink)"><path d="M75 48h10v16H75zM63 31h34v18H63Z"/><path stroke="#082839" stroke-width="5" fill="none" d="M65 32v14m30-14v14"/></g>
+</defs>
+<symbol id="pink" viewBox="0 0 160 120">
+ <path fill="url(#rubber)" d="M16 69C23 130 137 130 144 69Z"/>
+ <use href="#deck" color="#f53d82"/><use href="#pads"/><use href="#holder"/><use href="#mobile"/>
+</symbol>
+<symbol id="core" viewBox="0 0 160 120">
+ <ellipse cx="80" cy="101" rx="56" ry="12" fill="#142c39"/><ellipse cx="80" cy="97" rx="28" ry="12" fill="url(#rubber)"/>
+ <use href="#deck" color="#12baad"/><use href="#pads"/><use href="#holder"/><use href="#mobile"/>
+</symbol>
+<symbol id="wobble" viewBox="0 0 160 120">
+ <circle cx="80" cy="86" r="27" fill="url(#rubber)"/>
+ <g transform="rotate(-10 80 60)"><use href="#deck" color="#ec9832"/><ellipse cx="80" cy="66" rx="56" ry="21" fill="url(#ink)"/><ellipse cx="80" cy="66" rx="39" ry="14" fill="none" stroke="#779da5" stroke-width="2"/></g>
+</symbol>
+<symbol id="air" viewBox="0 0 160 120">
+ <ellipse cx="80" cy="84" rx="66" ry="28" fill="url(#rubber)"/><use href="#deck" color="#16b7bf"/>
+ <ellipse cx="80" cy="65" rx="51" ry="18" fill="none" stroke="#067079" stroke-width="3" stroke-dasharray="2 5"/>
+</symbol>
+<symbol id="rocker" viewBox="0 0 160 120">
+ <path fill="url(#ink)" d="M16 70Q80 152 144 70Z"/><path fill="#ef833f" d="M8 69l18-28h108l18 28v13H8Z"/>
+ <path fill="#ffc563" d="M8 69l18-28h108l18 28Z"/><use href="#pads" transform="translate(0 -8)"/>
+</symbol>
+<symbol id="springs" viewBox="0 0 160 120">
+ <use href="#deck" color="#35576b" transform="translate(0 47) scale(1 .65)"/>
+ <path d="M35 48l12 8-19 6 19 6-19 6 19 6-12 8m90-40-12 8 19 6-19 6 19 6-19 6 12 8M80 52v39" fill="none" stroke="url(#rubber)" stroke-width="7" stroke-linejoin="round"/>
+ <use href="#deck" color="#e75c45" transform="translate(0 -26)"/>
+</symbol>
+<symbol id="phone" viewBox="0 0 160 120"><use href="#mobile" transform="translate(-80 -8) scale(2)"/></symbol>
+<symbol id="mount" viewBox="0 0 160 120"><path d="M35 106h90" stroke="#132939" stroke-width="12" stroke-linecap="round"/><use href="#holder" transform="translate(-80 -24) scale(2)"/><path d="M53 29v31m54-31v31" stroke="#ffad3d" stroke-width="8"/></symbol>
+<symbol id="tv" viewBox="0 0 160 120">
+ <path d="M80 82v22m-31 0h62" stroke="#102b37" stroke-width="10"/>
+ <rect x="9" y="14" width="142" height="77" rx="6" fill="url(#glass)" stroke="#0c2530" stroke-width="7"/><path d="M24 73l29-44h37L61 73Zm48 0 29-44h12L84 73Z" fill="#fff" opacity=".32"/>
+</symbol>
+<use href="#pink"/>
+</svg>

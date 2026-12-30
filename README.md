@@ -4,17 +4,27 @@
 
 [Visit the game page](https://calke96861.github.io/Back-It-Up-Releases/) · [Watch the launch](https://calke96861.github.io/Back-It-Up-Releases/#launch) · [Release notes](https://github.com/calke96861/Back-It-Up-Releases/releases/tag/v0.2.1)
 
-## Mobile playtest · 0.2.1
+## How to play on a plank trainer
 
-<p align="center">
-<a href="https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.2.1/BackItUp-0.2.1-arm64.apk"><img src="mobile-apk.svg" width="46%" alt="Download Android APK"></a>
-<a href="https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.2.1/BackItUp-0.2.1-unsigned.ipa"><img src="mobile-ipa.svg" width="46%" alt="Download unsigned iPhone IPA"></a>
-</p>
+[![Concept art of a forearm plank trainer with the phone secured between the grips and the player looking down at the game](art/plank.webp)](https://calke96861.github.io/Back-It-Up-Releases/#play)
+
+**THINK YOU CAN BACK IT UP?** Now try it while holding a plank.
+
+Secure the phone to the moving deck. Calibrate at a comfortable center, then check each direction in Practice. Physical trainer testing is pending. Play directly on the mounted phone.
+
+[Explore the controls](https://calke96861.github.io/Back-It-Up-Releases/#play) · [Check your equipment](BALANCE-TRAINER-COMPATIBILITY.md)
+
+## Mobile playtest · 0.2.1
 
 - **[Android APK](https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.2.1/BackItUp-0.2.1-arm64.apk)** · Android 8 or later, ARM64. Debug-signed for playtesting. Open the downloaded file on your phone to install it.
 - **[Unsigned iPhone IPA](https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.2.1/BackItUp-0.2.1-unsigned.ipa)** · iOS 16 or later, ARM64. You must sign and provision the app for your device before installing. Safari cannot install this file directly.
 
 Early build. Physical phone testing is pending. [Verify the downloads with SHA-256](https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.2.1/SHA256SUMS.txt).
+
+<p align="center">
+<a href="https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.2.1/BackItUp-0.2.1-arm64.apk"><img src="mobile-apk.svg" width="46%" alt="Download Android APK"></a>
+<a href="https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.2.1/BackItUp-0.2.1-unsigned.ipa"><img src="mobile-ipa.svg" width="46%" alt="Download unsigned iPhone IPA"></a>
+</p>
 
 ## New in this build
 
@@ -40,7 +50,7 @@ Both clips show scripted gameplay from the Mac build with game audio.
 
 ## Take a turn
 
-Calibrate the phone, then lean back to reverse and sideways to steer. For touch controls, drag down and sideways, then lift your finger to stop. Pull forward to straighten the trailer. Keep the truck behind the red line.
+The intended controls use backward tilt for reverse and sideways tilt for steering. Check both axes before racing. For touch controls, drag down and sideways, then lift your finger to stop. Pull forward to straighten the trailer. Keep the truck behind the red line.
 
 Practice solo, challenge a friend in Duel or pass the phone around in Party for 3–12 drivers. A rail hit adds three seconds. A reset adds five. Lowest time wins.
 

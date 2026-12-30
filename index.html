@@ -87,23 +87,59 @@ body footer img.studio-logo{display:block;width:144px;height:auto;max-width:100%
 .copy h1 img{display:block;width:min(100%,380px);height:auto}
 .shots img{aspect-ratio:590/1278;object-fit:contain;background:#052a31}
 .shots{max-width:900px;margin:24px auto}
-</style></head>
-<body><header><b>Explosive Designs Game Studio</b><a href="#games">More games ↓</a></header>
+</style><link rel="stylesheet" href="trainer.css"></head>
+<body><header><a class="home" href="./"><b>Explosive Designs Game Studio</b></a><a href="#games">More games ↓</a></header>
 <main>
 <section class="hero">
-<img class="art" src="marina.png" alt="Cover art of a turquoise pickup and red runabout on a Florida ramp.">
+<picture><img class="art" width="1536" height="1024" src="art/plank.webp" alt="A player looks down while holding a forearm plank on a pink half-dome trainer, hands around the grips. The phone mounted between them shows a pickup backing a boat toward the green band."></picture>
 <div class="copy"><div class="eyebrow">Mobile playtest · 0.2.1</div>
 <h1><img src="media/Title.png" alt="Back It Up!"></h1>
-<h2>Everybody’s an expert until it’s their turn.</h2>
-<p>One phone. One boat ramp. One very nervous guy on the dock. Get the trailer lined up, launch the boat, then see who can beat your time.</p>
+<h2>THINK YOU CAN BACK IT UP?</h2>
+<p>Now try it while holding a plank.</p>
+<a class="tag" href="#play">How to play ↓</a> <a class="jump" href="#install">Install the game</a>
+</div></section>
+<p class="caption">Concept illustration · Keep your eyes on the phone between the grips. Tilt the deck to control the truck.</p>
+<section id="play">
+<small>Boat ramp basics</small><h2>How to Play</h2>
+<div class="setup"><div class="inset" role="img" aria-label="Close-up of the mounted phone angled toward the player between both hands"></div><p>Mount your phone in portrait orientation between the grips, facing you. Rest both forearms on the pads and hold the grips. Choose Solo practice, select tilt if available and tap <b>Calibrate</b>. Hold steady for one second, then start.</p></div>
+<div class="lesson" data-active="back">
+<div class="visual">
+<div class="diagram" aria-hidden="true">
+<div class="deck"><svg viewBox="0 0 160 120" aria-hidden="true"><use href="art/gear.svg#pink"/></svg></div>
+<div class="dial"><svg viewBox="0 0 120 120" class="wheel" aria-hidden="true">
+<circle cx="60" cy="60" r="49" fill="#123b40" stroke="#fee5ab" stroke-width="10"/>
+<path d="M13 51L60 58L107 51M60 58V107" stroke="#9ccac6" fill="none" stroke-width="11"/>
+<circle cx="60" cy="60" r="17" fill="#ffba47" stroke="#103032" stroke-width="5"/><path stroke="#f57041" stroke-width="12" d="M60 5V17"/>
+</svg><em>R</em></div></div>
+<strong aria-live="polite">Lean back → Reverse</strong><button class="demo" hidden>Play sequence</button>
+</div>
+<div class="moves"><button type="button" data-way="left" aria-pressed="false"><i aria-hidden="true">←</i><b>Left</b><span>Steer left</span></button><button type="button" data-way="right" aria-pressed="false"><i aria-hidden="true">→</i><b>Right</b><span>Steer right</span></button><button type="button" data-way="forward" aria-pressed="false"><i aria-hidden="true">↑</i><b>Forward</b><span>Drive forward</span></button><button type="button" data-way="back" aria-pressed="true"><i aria-hidden="true">↓</i><b>Back</b><span>Reverse</span></button><button type="button" data-way="center" aria-pressed="false"><i aria-hidden="true">◎</i><b>Center</b><span>Brake & hold</span></button></div></div>
+<p><b>Check your setup.</b> Select a direction above to preview the intended controls. Physical testing is pending. Try small movements one axis at a time in Practice. If the truck responds differently, switch to touch.</p>
+<p><b>Watch the hitch.</b> Left and right turn the steering wheel. When backing straight, the trailer initially swings the opposite way. Steer gently and unwind early. Stop, then hold the opposite direction for half a second to shift.</p>
+<section class="rules" aria-label="Game rules">
+<div><b>01 &nbsp; Back it up</b><p>Prefer touch? Drag down to reverse and sideways to steer. Pull forward to straighten out.</p></div>
+<div><b>02 &nbsp; Hold the green</b><p>Keep the truck behind the red line. Get both trailer wheels in the green band and hold still for one second. On touch, lift your finger to stop.</p></div>
+<div><b>03 &nbsp; Pass the phone</b><p>Try Solo, race a friend in Duel or play Party with 3–12 drivers. A hit adds three seconds. A reset adds five. Lowest time wins.</p></div>
+</section>
+</section>
+<section id="install" class="copy"><div class="eyebrow">Mobile playtest · 0.2.1</div><h2>Install Back It Up!</h2>
+<p class="install">The APK is debug-signed for playtesting. Open it on an ARM64 Android phone to install. <strong>The IPA requires Apple signing and provisioning</strong> for your device. You can’t install it directly from Safari.</p>
+<p class="install">Early build. Testing on physical phones is pending.</p>
+<div class="notes"><a href="#clips">▶ Watch gameplay</a> &nbsp; · &nbsp; <a href="https://github.com/calke96861/Back-It-Up-Releases/releases/tag/v0.2.1">Release notes</a> &nbsp; · &nbsp; <a href="https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.2.1/SHA256SUMS.txt">SHA-256</a></div>
 <div class="downloads" id="downloads">
 <a href="https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.2.1/BackItUp-0.2.1-arm64.apk">Android APK ↓<span>Android 8+ · ARM64</span></a>
 <a href="https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.2.1/BackItUp-0.2.1-unsigned.ipa">iPhone IPA ↓<span>Unsigned · iOS 16+</span></a>
 </div>
-<p class="install">The APK is debug-signed for playtesting. Open it on an ARM64 Android phone to install. <strong>The IPA requires Apple signing and provisioning</strong> for your device. You can’t install it directly from Safari.</p>
-<p class="install">Early build. Testing on physical phones is pending.</p>
-<div class="notes"><a href="#clips">▶ Watch gameplay</a> &nbsp; · &nbsp; <a href="https://github.com/calke96861/Back-It-Up-Releases/releases/tag/v0.2.1">Release notes</a> &nbsp; · &nbsp; <a href="https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.2.1/SHA256SUMS.txt">SHA-256</a></div>
-</div></section>
+</section>
+<section id="gear"><small>Set up your phone</small><h2>What You’ll Need</h2>
+<div class="kit"><div><svg viewBox="0 0 160 120" aria-hidden="true"><use href="art/gear.svg#pink"/></svg><b>Tilting plank trainer</b></div><div><svg viewBox="0 0 160 120" aria-hidden="true"><use href="art/gear.svg#phone"/></svg><b>iPhone or Android with the game</b></div><div><svg viewBox="0 0 160 120" aria-hidden="true"><use href="art/gear.svg#mount"/></svg><b>Secure mount on the moving deck</b></div><div><svg viewBox="0 0 160 120" aria-hidden="true"><use href="art/gear.svg#tv"/></svg><b>Optional TV if your phone supports mirroring</b></div></div>
+<h2>Bring Your Own Balance Trainer</h2>
+<p>Full control needs side-to-side and forward-back tilt. The mount must move with the deck. No trainer has completed physical testing yet.</p>
+<div class="lineup"><article><svg viewBox="0 0 160 120" aria-hidden="true"><use href="art/gear.svg#pink"/></svg><div><small>Expected Compatibility</small><h3>Half-dome plank trainer</h3><p>Two axes and a cradle between the grips.</p></div></article><article><svg viewBox="0 0 160 120" aria-hidden="true"><use href="art/gear.svg#core"/></svg><div><small>Expected Compatibility</small><h3>Multidirectional core trainer</h3><p>Look for independent tilt on both axes and a rigid mount.</p></div></article><article><svg viewBox="0 0 160 120" aria-hidden="true"><use href="art/gear.svg#wobble"/></svg><div><small>Requires Additional Testing</small><h3>Circular wobble board</h3><p>Check mounting space and whether both axes return to center.</p></div></article><article><svg viewBox="0 0 160 120" aria-hidden="true"><use href="art/gear.svg#rocker"/></svg><div><small>Planned Support</small><h3>Rocker plank board</h3><p>One axis cannot steer and select a gear. Assisted drive is a proposal.</p></div></article><article><svg viewBox="0 0 160 120" aria-hidden="true"><use href="art/gear.svg#springs"/></svg><div><small>Requires Additional Testing</small><h3>Spring platform</h3><p>Check for bounce that could trigger unwanted shifts.</p></div></article><article><svg viewBox="0 0 160 120" aria-hidden="true"><use href="art/gear.svg#air"/></svg><div><small>Requires Additional Testing</small><h3>Air-cushion board</h3><p>A flexible surface may move separately from the phone.</p></div></article></div>
+<p class="safety">Use compatible equipment according to its manufacturer's instructions. Secure your smartphone before playing and maintain a clear exercise area. Stay within your comfortable range of movement.</p>
+<a href="https://github.com/calke96861/Back-It-Up-Releases/blob/main/BALANCE-TRAINER-COMPATIBILITY.md">Read the compatibility assessment ↗</a>
+</section>
+<script src="trainer.js" defer></script>
 <section id="clips"><h2>Down at the ramp</h2>
 <p class="source"><a href="media/Pickup.png">Inspect the pickup</a> · <a href="media/Departure.png">See the launch</a></p>
 <p class="source">Scripted gameplay from the Mac build with game audio. Listen for the gulls, the engine and the splash.</p>
@@ -113,11 +149,6 @@ body footer img.studio-logo{display:block;width:144px;height:auto;max-width:100%
 <article id="dockside"><video controls playsinline preload="none" poster="media/Dockside.png" src="media/dockside.mp4" aria-label="The fisherman rescues his cooler, followed by the harbor and pickup"></video>
 <div><small>12 seconds</small><h3>Save the cooler</h3><p>Meet the fisherman and his pelican, take a look across the harbor, then get up close to the pickup.</p><p><a href="media/dockside.mp4">Open marina clip ↗</a></p></div></article>
 </div></section>
-<section class="rules" aria-label="How to play">
-<div><b>01 &nbsp; Back it up</b><p>Calibrate, then lean back to reverse and sideways to steer. Prefer touch? Drag down and sideways. Pull forward to straighten out.</p></div>
-<div><b>02 &nbsp; Hold the green</b><p>Keep the truck behind the red line. Get both trailer wheels in the green band and hold still for one second. On touch, lift your finger to stop.</p></div>
-<div><b>03 &nbsp; Pass the phone</b><p>Try Solo, race a friend in Duel or play Party with 3–12 drivers. A hit adds three seconds. A reset adds five. Lowest time wins.</p></div>
-</section>
 <h2>From the first tap to the last turn</h2>
 <p class="source">In 0.2.1, choose Play solo, take turns as Driver 1 and Driver 2, or fill in your own Party roster. Pause to check the controls or recalibrate.</p>
 <div class="shots">

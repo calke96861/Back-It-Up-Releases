@@ -1,0 +1,75 @@
+header .home{flex:1;text-decoration:none}
+.hero{grid-template-columns:1.55fr 1fr}
+.hero picture{display:grid;background:#092c31;align-content:center}
+.hero .art{display:block;min-height:0;height:auto;aspect-ratio:3/2}
+.hero .copy{padding:clamp(18px,2.3vw,36px)}
+.hero h1 img{width:min(78%,310px);margin:auto}
+.hero h2{font-weight:1000;font-style:italic;font-size:clamp(28px,3.1vw,45px);line-height:1}
+.hero p{margin:10px 0 16px;font-weight:700}
+.jump{display:inline-block;font-size:.87rem;margin:8px;font-weight:750}
+.caption{font-size:.83rem;margin-top:10px;color:#bfddd6}
+#play,#gear{margin:40px auto}
+#play,#gear,#install{scroll-margin:18px}
+#play small,#gear>small{color:#ffca68}
+#play h2,#gear h2,#install h2{margin:8px 0 14px}
+#play>p,#gear>p{max-width:88ch;margin:12px 0;color:#e5f3de}
+#play b{color:#ffcd7a}
+#install{background:#fff0cc;color:#103b3b;border-radius:18px}
+.downloads{margin-top:20px}
+.lesson,.kit,.lineup,.diagram,.moves{display:grid;gap:12px}
+.lesson{grid-template-columns:1fr 1.15fr;margin:22px 0;background:#05282d;border-radius:20px;padding:clamp(12px,2vw,28px);align-items:center}
+.diagram{grid-template-columns:1.4fr 1fr;align-items:center;max-width:370px;margin:auto;perspective:480px}
+.diagram svg,.kit svg,.lineup svg{display:block;width:100%}
+.diagram .wheel{width:80%;margin:auto}
+.visual{text-align:center;color:#79f5dd;font-size:1.2rem}
+.visual strong{display:block;margin-top:10px}
+.moves{gap:6px}
+.moves button{display:grid;grid-template-columns:40px 1fr 1.25fr;align-items:center;color:#fff6d8;border:2px solid transparent;background:#12484c;text-align:left;border-radius:10px;font:inherit;cursor:pointer;min-height:48px;padding:5px}
+.moves button:focus-visible,.moves button:hover{outline:2px solid white;outline-offset:1px}
+.moves i{font:700 1.4rem system-ui;text-align:center}
+.moves button[aria-pressed=true],#play button[aria-pressed=true] b{background:#ffca68;color:#062c30}
+.deck,.wheel{transition:transform .45s ease}
+[data-active=left] .deck{transform:rotate(-11deg)}
+[data-active=right] .deck{transform:rotate(11deg)}
+[data-active=left] .wheel{transform:rotate(-60deg)}
+[data-active=right] .wheel{transform:rotate(60deg)}
+[data-active=forward] .deck{transform:rotateX(27deg) translateY(-6px)}
+[data-active=back] .deck{transform:rotateX(-24deg) translateY(5px)}
+[data-active=forward] .wheel{transform:translateY(-10px)}
+[data-active=back] .wheel{transform:translateY(10px)}
+.kit{grid-template-columns:repeat(4,1fr);margin:22px 0 42px}
+.kit div{text-align:center;background:#c7efe4;color:#093c3f;border-radius:15px;padding:12px}
+.kit svg{max-width:120px;margin:auto}
+.lineup{grid-template-columns:1fr 1fr;margin:22px 0}
+.lineup article{display:grid;grid-template-columns:30% 1fr;gap:16px;align-items:center;background:#fff1d1;color:#093c3f;border-radius:16px;padding:18px}
+.lineup article:nth-child(-n+2){grid-template-columns:40% 1fr;background:#ffdf9e}
+.lineup small{font-size:.73rem;letter-spacing:.05em;color:#863319}
+.lineup h3{line-height:1.14;margin:6px 0}
+.lineup p,.kit b{font-size:.93rem;line-height:1.4}
+.safety{border-left:4px solid #ffca68;padding:4px 15px}
+@media(max-width:980px){
+.hero{grid-template-columns:1.2fr 1fr}
+.lineup{grid-template-columns:1fr}
+.hero .copy{padding:16px}
+}
+@media(max-width:800px){
+.hero,.lesson{grid-template-columns:1fr}
+.hero .copy{text-align:center;padding:20px}
+.hero .eyebrow{justify-content:center;font-size:.74rem}
+.hero h1 img{max-width:215px}
+.kit{grid-template-columns:1fr 1fr}
+.moves button{grid-template-columns:30px 1fr 1.28fr;font-size:.91rem}
+.lineup article,.lineup article:nth-child(-n+2){grid-template-columns:1fr;padding:16px}
+.lineup svg{max-width:130px;margin:auto}
+.lineup article:nth-child(-n+2) svg{max-width:195px}
+.kit div{padding:8px}
+header .home b{display:block;max-width:none}
+}
+@media(prefers-reduced-motion:reduce){.deck,.wheel,.edgs-links .edgs-game img{transition:none}}
+.setup{display:flex;align-items:center;gap:20px;max-width:1000px}
+.inset{flex:none;width:200px;aspect-ratio:1.65;background:url(art/plank.webp) 86% 47% / 312% auto;border-radius:14px}
+.dial{position:relative}
+.dial em{position:absolute;inset:0;display:grid;place-items:center;font:bold 1rem system-ui;color:#062c30}
+[data-active=forward] .wheel,[data-active=back] .wheel{transform:none}
+button.demo{background:transparent;color:#ffda91;border:none;text-decoration:underline;text-underline-offset:4px;padding:10px;cursor:pointer;font:inherit;font-size:.85rem}
+@media(max-width:600px){.setup{display:block}.inset{width:100%;margin-bottom:12px}}
