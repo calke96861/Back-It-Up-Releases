@@ -1,10 +1,10 @@
 # Back It Up! • Balance trainer compatibility
 
-Applies to the [0.3.2 mobile playtest](https://github.com/calke96861/Back-It-Up-Releases/releases/tag/v0.3.2). The [control preview](https://calke96861.github.io/Back-It-Up-Releases/#play) illustrates intended responses. It does not read sensors. No physical trainer or phone pairing is verified yet.
+Applies to the [0.3.3 mobile playtest](https://github.com/calke96861/Back-It-Up-Releases/releases/tag/v0.3.3). The [control preview](https://calke96861.github.io/Back-It-Up-Releases/#play) illustrates intended responses. It does not read sensors. No physical trainer or phone pairing is verified yet.
 
 ## Current behavior and evidence
 
-The 0.3.2 build handles menu taps directly on mobile. The Android and iPhone builds can use a gravity sensor when available. The web player uses touch or keyboard. The pictured trainer has a recessed slot for either portrait or landscape placement. Both 0.3.2 mobile builds specify portrait in their build settings. Lay the phone flat and secure in the slot, screen up, with the top edge away from you. A phone on a nearby table cannot measure deck movement. The player watches the phone. External mirroring depends on the device and has not been tested.
+The 0.3.3 build handles menu taps directly on mobile. The Android and iPhone builds can use a gravity sensor when available. The web player uses touch or keyboard. The pictured trainer has a recessed slot for either portrait or landscape placement. Both 0.3.3 mobile builds specify portrait in their build settings. Lay the phone flat and secure in the slot, screen up, with the top edge away from you. A phone on a nearby table cannot measure deck movement. The player watches the phone. External mirroring depends on the device and has not been tested.
 
 | Intended movement | Software response | Evidence and open checks |
 | --- | --- | --- |
