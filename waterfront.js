@@ -27,3 +27,38 @@
     sync();
   }).observe(film);
 })();
+
+// Only a deliberate tap starts the score. Give gameplay videos the audio.
+(() => {
+  const song = document.querySelector('.soundtrack audio');
+  const toggle = song.nextElementSibling;
+  const clips = Array.from(document.querySelectorAll('.films video'));
+  let requested = false;
+  function display() {
+    toggle.textContent = requested ? 'Ⅱ Pause music' : '▶ Play music';
+    toggle.setAttribute('aria-pressed', String(requested));
+  }
+  function syncMusic() {
+    if (!requested || document.hidden || clips.some(v => !v.paused && !v.muted)) {
+      song.pause();
+    } else {
+      song.play().catch(error => {
+        if (error.name === 'AbortError') return;
+        requested = false;
+        display();
+        toggle.textContent = 'Retry music';
+      });
+    }
+  }
+  toggle.hidden = false;
+  song.volume = 0.45;
+  toggle.onclick = () => {
+    requested = !requested;
+    if (requested) clips.forEach(v => v.pause());
+    display();
+    syncMusic();
+  };
+  clips.forEach(v => ['play','pause','ended','volumechange'].forEach(event =>
+    v.addEventListener(event, syncMusic)));
+  document.addEventListener('visibilitychange', syncMusic);
+})();
