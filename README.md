@@ -1,26 +1,36 @@
-# Back It Up!
+<p align="center"><a href="https://calke96861.github.io/Back-It-Up-Releases/"><img src="media/Title.png" width="375" alt="Back It Up!"></a></p>
 
 **Everybody’s an expert until it’s their turn.** Back a vintage pickup and a red runabout down a Florida boat ramp. Get both trailer wheels into the green, hold still for one second, and watch the boat float free.
 
-[Visit the game page](https://calke96861.github.io/Back-It-Up-Releases/) · [Watch the launch](https://calke96861.github.io/Back-It-Up-Releases/#launch) · [Release notes](https://github.com/calke96861/Back-It-Up-Releases/releases/tag/v0.2.0)
+[Visit the game page](https://calke96861.github.io/Back-It-Up-Releases/) · [Watch the launch](https://calke96861.github.io/Back-It-Up-Releases/#launch) · [Release notes](https://github.com/calke96861/Back-It-Up-Releases/releases/tag/v0.2.1)
 
-## Mobile playtest · 0.2.0
+## Mobile playtest · 0.2.1
 
 <p align="center">
-<a href="https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.2.0/BackItUp-0.2.0-arm64.apk"><img src="mobile-apk.svg" width="46%" alt="Download Android APK"></a>
-<a href="https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.2.0/BackItUp-0.2.0-unsigned.ipa"><img src="mobile-ipa.svg" width="46%" alt="Download unsigned iPhone IPA"></a>
+<a href="https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.2.1/BackItUp-0.2.1-arm64.apk"><img src="mobile-apk.svg" width="46%" alt="Download Android APK"></a>
+<a href="https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.2.1/BackItUp-0.2.1-unsigned.ipa"><img src="mobile-ipa.svg" width="46%" alt="Download unsigned iPhone IPA"></a>
 </p>
 
-- **[Android APK](https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.2.0/BackItUp-0.2.0-arm64.apk)** · Android 8 or later, ARM64. Debug-signed for playtesting. Open the downloaded file on your phone to install it.
-- **[Unsigned iPhone IPA](https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.2.0/BackItUp-0.2.0-unsigned.ipa)** · iOS 16 or later, ARM64. You must sign and provision the app for your device before installing. Safari cannot install this file directly.
+- **[Android APK](https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.2.1/BackItUp-0.2.1-arm64.apk)** · Android 8 or later, ARM64. Debug-signed for playtesting. Open the downloaded file on your phone to install it.
+- **[Unsigned iPhone IPA](https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.2.1/BackItUp-0.2.1-unsigned.ipa)** · iOS 16 or later, ARM64. You must sign and provision the app for your device before installing. Safari cannot install this file directly.
 
-Early build. Physical phone testing is pending. [Verify the downloads with SHA-256](https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.2.0/SHA256SUMS.txt).
+Early build. Physical phone testing is pending. [Verify the downloads with SHA-256](https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.2.1/SHA256SUMS.txt).
+
+## New in this build
+
+Start with **Play solo**, take turns as **Driver 1** and **Driver 2** in Duel or enter your own Party roster. Pause to review the controls, recalibrate or end your attempt.
+
+<p align="center">
+<a href="media/Ramp.png"><img src="media/Ramp.png" width="28%" alt="The new home screen"></a>
+<a href="media/Turn.png"><img src="media/Turn.png" width="28%" alt="Steering toward the launch band"></a>
+<a href="media/Pause.png"><img src="media/Pause.png" width="28%" alt="Pause and recalibrate"></a>
+</p>
 
 ## See it in motion
 
 <p align="center">
 <a href="https://calke96861.github.io/Back-It-Up-Releases/#dockside"><img src="media/Dockside.png" width="30%" alt="Watch the marina tour"></a>
-<a href="https://calke96861.github.io/Back-It-Up-Releases/#launch"><img src="media/Turn.png" width="30%" alt="Watch the driver steer toward the green band"></a>
+<a href="https://calke96861.github.io/Back-It-Up-Releases/#launch"><img src="media/Entry.png" width="30%" alt="Watch the trailer reach the water"></a>
 <a href="https://calke96861.github.io/Back-It-Up-Releases/#launch"><img src="media/Departure.png" width="30%" alt="Watch the runabout float away"></a>
 </p>
 

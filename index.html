@@ -82,24 +82,30 @@ body footer img.studio-logo{display:block;width:144px;height:auto;max-width:100%
 @media(max-width:920px){.films article{display:block}.films video{max-height:58vh;margin-bottom:10px}.films h3{font-size:1.2rem}.shots{gap:8px}.copy{padding:21px}}
 @media(max-width:680px){.art{height:62vw;object-position:50% 60%}.films{grid-template-columns:1fr;gap:26px}.films article{display:grid;grid-template-columns:49% 1fr;gap:5%}.films video{margin:0}.films p,.shots span{font-size:.8rem}.films small{font-size:.69rem}header b{max-width:60%}.downloads a{flex-basis:130px;font-size:.94rem}.downloads span{font-size:.72rem}}
 </style>
-</head>
+<style>
+.copy h1{margin:14px auto;transform:none;line-height:0}
+.copy h1 img{display:block;width:min(100%,380px);height:auto}
+.shots img{aspect-ratio:590/1278;object-fit:contain;background:#052a31}
+.shots{max-width:900px;margin:24px auto}
+</style></head>
 <body><header><b>Explosive Designs Game Studio</b><a href="#games">More games ↓</a></header>
 <main>
 <section class="hero">
 <img class="art" src="marina.png" alt="Cover art of a turquoise pickup and red runabout on a Florida ramp.">
-<div class="copy"><div class="eyebrow">Mobile playtest · 0.2.0</div>
-<h1>BACK <span>IT UP!</span></h1>
+<div class="copy"><div class="eyebrow">Mobile playtest · 0.2.1</div>
+<h1><img src="media/Title.png" alt="Back It Up!"></h1>
 <h2>Everybody’s an expert until it’s their turn.</h2>
 <p>One phone. One boat ramp. One very nervous guy on the dock. Get the trailer lined up, launch the boat, then see who can beat your time.</p>
 <div class="downloads" id="downloads">
-<a href="https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.2.0/BackItUp-0.2.0-arm64.apk">Android APK ↓<span>Android 8+ · ARM64</span></a>
-<a href="https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.2.0/BackItUp-0.2.0-unsigned.ipa">iPhone IPA ↓<span>Unsigned · iOS 16+</span></a>
+<a href="https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.2.1/BackItUp-0.2.1-arm64.apk">Android APK ↓<span>Android 8+ · ARM64</span></a>
+<a href="https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.2.1/BackItUp-0.2.1-unsigned.ipa">iPhone IPA ↓<span>Unsigned · iOS 16+</span></a>
 </div>
 <p class="install">The APK is debug-signed for playtesting. Open it on an ARM64 Android phone to install. <strong>The IPA requires Apple signing and provisioning</strong> for your device. You can’t install it directly from Safari.</p>
 <p class="install">Early build. Testing on physical phones is pending.</p>
-<div class="notes"><a href="#clips">▶ Watch gameplay</a> &nbsp; · &nbsp; <a href="https://github.com/calke96861/Back-It-Up-Releases/releases/tag/v0.2.0">Release notes</a> &nbsp; · &nbsp; <a href="https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.2.0/SHA256SUMS.txt">SHA-256</a></div>
+<div class="notes"><a href="#clips">▶ Watch gameplay</a> &nbsp; · &nbsp; <a href="https://github.com/calke96861/Back-It-Up-Releases/releases/tag/v0.2.1">Release notes</a> &nbsp; · &nbsp; <a href="https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.2.1/SHA256SUMS.txt">SHA-256</a></div>
 </div></section>
 <section id="clips"><h2>Down at the ramp</h2>
+<p class="source"><a href="media/Pickup.png">Inspect the pickup</a> · <a href="media/Departure.png">See the launch</a></p>
 <p class="source">Scripted gameplay from the Mac build with game audio. Listen for the gulls, the engine and the splash.</p>
 <div class="films">
 <article id="launch"><video controls playsinline preload="none" poster="media/Entry.png" src="media/launch.mp4" aria-label="A driver reverses, holds the target and launches the boat"></video>
@@ -112,10 +118,12 @@ body footer img.studio-logo{display:block;width:144px;height:auto;max-width:100%
 <div><b>02 &nbsp; Hold the green</b><p>Keep the truck behind the red line. Get both trailer wheels in the green band and hold still for one second. On touch, lift your finger to stop.</p></div>
 <div><b>03 &nbsp; Pass the phone</b><p>Try Solo, race a friend in Duel or play Party with 3–12 drivers. A hit adds three seconds. A reset adds five. Lowest time wins.</p></div>
 </section>
+<h2>From the first tap to the last turn</h2>
+<p class="source">In 0.2.1, choose Play solo, take turns as Driver 1 and Driver 2, or fill in your own Party roster. Pause to check the controls or recalibrate.</p>
 <div class="shots">
-<a href="media/Pickup.png"><img loading="lazy" src="media/Pickup.png" alt="Seafoam pickup with a wood bed and round headlights"><span>The pickup ↗</span></a>
-<a href="media/Turn.png"><img loading="lazy" src="media/Turn.png" alt="The truck and trailer reversing toward the target"><span>The approach ↗</span></a>
-<a href="media/Departure.png"><img loading="lazy" src="media/Departure.png" alt="Red runabout afloat with the trailer pulling clear"><span>The launch ↗</span></a>
+<a href="media/Ramp.png"><img loading="lazy" src="media/Ramp.png" alt="New title and game modes"><span>Home ↗</span></a>
+<a href="media/Turn.png"><img loading="lazy" src="media/Turn.png" alt="Backing the boat toward the launch band"><span>Driving ↗</span></a>
+<a href="media/Pause.png"><img loading="lazy" src="media/Pause.png" alt="Recalibrate, check controls or end an attempt"><span>Pause ↗</span></a>
 </div></main>
 <nav class="edgs-links" aria-label="More studio games" id="games">
 <div class="edgs-head"><h2>More games</h2></div>
