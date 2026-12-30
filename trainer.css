@@ -94,8 +94,8 @@ button.demo{background:transparent;color:#ffda91;border:none;text-decoration:und
 main>.views{margin-top:24px;border-radius:20px;grid-template-columns:1fr 1fr}
 @media(max-width:800px){
   main>.views{grid-template-columns:1fr}
-  .waterfront video{max-height:68svh;object-fit:contain}
-  .waterfront{background:linear-gradient(#1679a6,#09495a)}
+  .waterfront video{max-height:78svh;object-fit:contain}
+  .waterfront{background:#071e2d}
 }
 .soundtrack{display:flex;align-items:center;gap:12px;margin-top:16px;font-weight:750;font-style:italic;color:#864123}
 .soundtrack button{font:italic 900 .94rem system-ui;color:#fff3ce;background:#08394a;border:0;border-radius:6px;box-shadow:0 3px #021f2a;padding:12px 15px;cursor:pointer}

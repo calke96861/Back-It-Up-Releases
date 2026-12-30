@@ -1,19 +1,19 @@
-<p align="center"><a href="https://calke96861.github.io/Back-It-Up-Releases/"><img src="media/waterfront.jpg" width="320" alt="Back It Up! Open the animated waterfront"></a></p>
+<p align="center"><a href="https://calke96861.github.io/Back-It-Up-Releases/"><img src="media/two-rigs.jpg" width="390" alt="Back It Up! Florida Boat Ramp and Midnight Freight"></a></p>
 
 **Everybody’s an expert until it’s their turn.** Launch a red runabout at a Florida boat ramp or back a black-and-gold semi into Bay 17. Both rigs and all twelve courses come in one game.
 
-[Hear Dockside Drift](https://calke96861.github.io/Back-It-Up-Releases/media/Dockside-Drift.mp3) · [See the animated waterfront](https://calke96861.github.io/Back-It-Up-Releases/) · [Watch the launch](https://calke96861.github.io/Back-It-Up-Releases/#launch) · [Release notes](https://github.com/calke96861/Back-It-Up-Releases/releases/tag/v0.3.0)
+[Hear Dockside Drift](https://calke96861.github.io/Back-It-Up-Releases/media/Dockside-Drift.mp3) · [Watch the two-rig intro](https://calke96861.github.io/Back-It-Up-Releases/) · [Watch the launch](https://calke96861.github.io/Back-It-Up-Releases/#launch) · [Release notes](https://github.com/calke96861/Back-It-Up-Releases/releases/tag/v0.3.1)
 
-## Mobile playtest · 0.3.0
+## Mobile playtest · 0.3.1
 
-- **[Android APK](https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.3.0/BackItUp-0.3.0-arm64.apk)** · Android 8 or later, ARM64. Debug-signed for playtesting. Open the downloaded file on your phone to install it.
-- **[Unsigned iPhone IPA](https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.3.0/BackItUp-0.3.0-unsigned.ipa)** · iOS 16 or later, ARM64. You must sign and provision the app for your device before installing. Safari cannot install this file directly.
+- **[Android APK](https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.3.1/BackItUp-0.3.1-arm64.apk)** · Android 8 or later, ARM64. Debug-signed for playtesting. Open the downloaded file on your phone to install it.
+- **[Unsigned iPhone IPA](https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.3.1/BackItUp-0.3.1-unsigned.ipa)** · iOS 16 or later, ARM64. You must sign and provision the app for your device before installing. Safari cannot install this file directly.
 
-Early build. Physical phone testing is pending. [Verify the downloads with SHA-256](https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.3.0/SHA256SUMS.txt).
+Early build. Physical phone testing is pending. [Verify the downloads with SHA-256](https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.3.1/SHA256SUMS.txt).
 
 <p align="center">
-<a href="https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.3.0/BackItUp-0.3.0-arm64.apk"><img src="mobile-apk.svg" width="46%" alt="Download Android APK"></a>
-<a href="https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.3.0/BackItUp-0.3.0-unsigned.ipa"><img src="mobile-ipa.svg" width="46%" alt="Download unsigned iPhone IPA"></a>
+<a href="https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.3.1/BackItUp-0.3.1-arm64.apk"><img src="mobile-apk.svg" width="46%" alt="Download Android APK"></a>
+<a href="https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.3.1/BackItUp-0.3.1-unsigned.ipa"><img src="mobile-ipa.svg" width="46%" alt="Download unsigned iPhone IPA"></a>
 </p>
 
 ## Midnight Freight
@@ -50,7 +50,7 @@ Lay the phone flat, screen up, in the recessed slot between the grips. The pictu
 
 **Hold to drive.** Drag down to reverse, move sideways to steer, and lift your driving finger to brake. The solid line predicts the truck’s path. The dashed line shows the trailer’s path. The diamonds show where the trailer wheels would stop if you braked now.
 
-**Make it yours.** Tap Pause in the upper right for the control guide. Open About to turn off the waterfront animation or the original music, *Dockside Drift*. The home sound button mutes everything.
+**Make it yours.** Tap Pause in the upper right for the control guide. Open About to turn off the intro animation or the original music, *Dockside Drift*. The home sound button mutes everything.
 
 <p align="center">
 <a href="media/Ramp.png"><img src="media/Ramp.png" width="28%" alt="The new home screen"></a>
