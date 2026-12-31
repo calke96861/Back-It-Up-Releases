@@ -1,39 +1,53 @@
-<p align="center"><a href="https://calke96861.github.io/Back-It-Up-Releases/"><img src="media/041/cover.jpg" width="390" alt="Back It Up! Three rigs, 18 courses"></a></p>
+<p align="center"><a href="https://calke96861.github.io/Back-It-Up-Releases/"><img src="media/050/cover.jpg" width="390" alt="Back It Up! Three rigs, 18 courses"></a></p>
 
-**Everybody’s an expert until it’s their turn.** Launch a boat in Florida, dock a semi at Bay 17 or squeeze a camper between the pines. Three rigs, six courses each, all in one download.
+**Everybody’s an expert until it’s their turn.** Launch a boat in Florida and steer it home through a crosscurrent. Back a semi into Bay 17 or park a camper between the pines. Three rigs, 18 courses and a new return by water.
 
-[Hear Dockside Drift](https://calke96861.github.io/Back-It-Up-Releases/media/Dockside-Drift.mp3) · [Watch the animated intro](https://calke96861.github.io/Back-It-Up-Releases/) · [Explore the campsites](https://calke96861.github.io/Back-It-Up-Releases/#camp) · [Release notes](https://github.com/calke96861/Back-It-Up-Releases/releases/tag/v0.4.1)
+[Hear Dockside Drift](https://calke96861.github.io/Back-It-Up-Releases/media/Dockside-Drift.mp3) · [Watch the animated intro](https://calke96861.github.io/Back-It-Up-Releases/) · [Explore the campsites](https://calke96861.github.io/Back-It-Up-Releases/#camp) · [Release notes](https://github.com/calke96861/Back-It-Up-Releases/releases/tag/v0.5.0)
 
-## Mobile playtest · 0.4.1
+## Mobile playtest · 0.5.0
 
-- **[Android APK](https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.4.1/BackItUp-0.4.1-arm64.apk)** · Android 8 or later, ARM64. Debug-signed for playtesting. Open the downloaded file on your phone to install it.
-- **[Unsigned iPhone IPA](https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.4.1/BackItUp-0.4.1-unsigned.ipa)** · iOS 16 or later, ARM64. You must sign and provision the app for your device before installing. Safari cannot install this file directly.
+- **[Android APK](https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.5.0/BackItUp-0.5.0-arm64.apk)** · Android 8 or later, ARM64. Debug-signed for playtesting. Open the downloaded file on your phone to install it.
+- **[Unsigned iPhone IPA](https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.5.0/BackItUp-0.5.0-unsigned.ipa)** · iOS 16 or later, ARM64. You must sign and provision the app for your device before installing. Safari cannot install this file directly.
 
-Build 14 includes new parking cues and one calibration per tilt session. Physical phone testing is pending. [Verify the downloads with SHA-256](https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.4.1/SHA256SUMS.txt).
+Build 15 adds touch-controlled boat returns. Physical phone testing is pending. [Verify the downloads with SHA-256](https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.5.0/SHA256SUMS.txt).
 
 <p align="center">
-<a href="https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.4.1/BackItUp-0.4.1-arm64.apk"><img src="mobile-apk.svg" width="46%" alt="Download Android APK"></a>
-<a href="https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.4.1/BackItUp-0.4.1-unsigned.ipa"><img src="mobile-ipa.svg" width="46%" alt="Download unsigned iPhone IPA"></a>
+<a href="https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.5.0/BackItUp-0.5.0-arm64.apk"><img src="mobile-apk.svg" width="46%" alt="Download Android APK"></a>
+<a href="https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.5.0/BackItUp-0.5.0-unsigned.ipa"><img src="mobile-ipa.svg" width="46%" alt="Download unsigned iPhone IPA"></a>
 </p>
+
+## Bring Her Home
+
+The locals have pulled up in their golf carts. Can you bring the boat back through a crossing wake? Pick the trailer or a slip and choose calm water, 1 knot or 2 knots with a wake.
+
+<p align="center">
+<a href="media/050/Wake.jpg"><img width="29%" src="media/050/Wake.jpg" alt="A crossing wake approaches from the left"></a>
+<a href="media/050/Retrieved.jpg"><img width="29%" src="media/050/Retrieved.jpg" alt="Boat secured on the trailer"></a>
+<a href="media/050/Moored.jpg"><img width="29%" src="media/050/Moored.jpg" alt="Boat tied up between the piers"></a>
+</p>
+
+[Watch both approaches with sound](https://calke96861.github.io/Back-It-Up-Releases/#return) · [Trailer video](https://calke96861.github.io/Back-It-Up-Releases/media/050/Trailer.mp4) · [Slip video](https://calke96861.github.io/Back-It-Up-Releases/media/050/Slip.mp4) · [Return controls](media/050/ReturnSetup.png)
+
+Select **Play solo → Boat return** or let the Solo Florida launch play through. Drag up for power, sideways to steer and down to reverse. Lift to coast. Center the boat and hold neutral for a second below 0.42 m/s. This touch-only practice run leaves launch records, Duel and Party scoring unchanged.
 
 ## Campground Chaos
 
 Follow the gravel through the trees. Line up the camper door with the gold patio step, leave room for the slide-out and hold still for one second. The last site throws in a blind bend and rain after dark.
 
 <p align="center">
-<a href="media/041/Approach18.png"><img width="23%" src="media/041/Approach18.png" alt="After Dark in the rain"></a>
-<a href="media/041/Park17.png"><img width="23%" src="media/041/Park17.png" alt="Door aligned at the patio"></a>
-<a href="media/041/Finish16.png"><img width="23%" src="media/041/Finish16.png" alt="The awning open at sunset"></a>
-<a href="media/041/Finish18.png"><img width="23%" src="media/041/Finish18.png" alt="Campfire in the rain"></a>
+<a href="media/050/Approach18.png"><img width="23%" src="media/050/Approach18.png" alt="After Dark in the rain"></a>
+<a href="media/050/Park17.png"><img width="23%" src="media/050/Park17.png" alt="Door aligned at the patio"></a>
+<a href="media/050/Finish16.png"><img width="23%" src="media/050/Finish16.png" alt="The awning open at sunset"></a>
+<a href="media/050/Finish18.png"><img width="23%" src="media/050/Finish18.png" alt="Campfire in the rain"></a>
 </p>
 
-[Listen to Campfire](https://calke96861.github.io/Back-It-Up-Releases/media/041/Campfire.mp3) · [Watch the eight-second intro](https://calke96861.github.io/Back-It-Up-Releases/media/041/intro.mp4)
+[Listen to Campfire](https://calke96861.github.io/Back-It-Up-Releases/media/050/Campfire.mp3) · [Watch the eight-second intro](https://calke96861.github.io/Back-It-Up-Releases/media/050/intro.mp4)
 
 ## Midnight Freight
 
 <p align="center">
-<a href="media/041/Yard.png"><img width="28%" src="media/041/Yard.png" alt="Approach to Bay 17"></a>
-<a href="media/041/Dock.png"><img width="28%" src="media/041/Dock.png" alt="A 32 cm gap at the dock"></a>
+<a href="media/050/Yard.png"><img width="28%" src="media/050/Yard.png" alt="Approach to Bay 17"></a>
+<a href="media/050/Dock.png"><img width="28%" src="media/050/Dock.png" alt="A 32 cm gap at the dock"></a>
 </p>
 
 [See the freight yard](https://calke96861.github.io/Back-It-Up-Releases/#freight) · [Night Shift](https://calke96861.github.io/Back-It-Up-Releases/media/NightShift.mp3) · [Night Run](https://calke96861.github.io/Back-It-Up-Releases/media/NightRun.mp3)
@@ -65,12 +79,12 @@ Lay the phone flat, screen up, in the recessed slot between the grips. The pictu
 **Make it yours.** Tap Pause in the upper right for the control guide. Open About to turn off the intro animation or the original music, *Dockside Drift*. The home sound button mutes everything.
 
 <p align="center">
-<a href="media/041/Rigs.png"><img width="28%" src="media/041/Rigs.png" alt="Choose a rig"></a>
-<a href="media/041/Marina.png"><img width="28%" src="media/041/Marina.png" alt="Boat ramp approach"></a>
-<a href="media/041/Launch.png"><img width="28%" src="media/041/Launch.png" alt="Launching the boat"></a>
+<a href="media/050/Rigs.png"><img width="28%" src="media/050/Rigs.png" alt="Choose a rig"></a>
+<a href="media/050/Marina.png"><img width="28%" src="media/050/Marina.png" alt="Boat ramp approach"></a>
+<a href="media/050/Launch.png"><img width="28%" src="media/050/Launch.png" alt="Launching the boat"></a>
 </p>
 
-Gameplay screenshots from the 0.4.1 Mac build.
+Gameplay screenshots from the 0.5.0 Mac build.
 
 ## Take a turn
 

@@ -32,7 +32,7 @@
 (() => {
   const song = document.querySelector('.soundtrack audio');
   const toggle = song.nextElementSibling;
-  const clips = Array.from(document.querySelectorAll('.films video, #freight video'));
+  const clips = Array.from(document.querySelectorAll('.films video, #freight video, #return video'));
   let requested = false;
   function display() {
     toggle.textContent = requested ? 'Ⅱ Pause music' : '▶ Play music';
@@ -58,6 +58,7 @@
     display();
     syncMusic();
   };
+  clips.forEach(v => v.addEventListener("play", () => clips.forEach(other => { if (other !== v) other.pause(); })));
   clips.forEach(v => ['play','pause','ended','volumechange'].forEach(event =>
     v.addEventListener(event, syncMusic)));
   document.addEventListener('visibilitychange', syncMusic);
