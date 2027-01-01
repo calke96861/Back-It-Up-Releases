@@ -115,6 +115,13 @@ footer .studio-end em{font:italic 500 14px/1.45 system-ui,sans-serif;color:inher
 #return .tag{color:#082f31;background:#ffc058}
 #return .tag:focus-visible{outline-offset:5px}
 #return p{max-width:42ch}
+#tv-preview{background:linear-gradient(135deg,#092438,#064944);grid-template-columns:4fr 6fr;gap:24px}
+#tv-preview video{aspect-ratio:16/9;height:auto;max-height:none;object-fit:contain}
+#tv-preview .stills{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:10px}
+#tv-preview img{height:auto;aspect-ratio:16/9}
+#tv-preview .downloads{display:flex;gap:10px;flex-wrap:wrap}
+#tv-preview .downloads a{color:#102331;background:#ffc058;border-radius:12px;padding:12px 16px;font-weight:bold;text-decoration:none}
+@media(max-width:800px){#tv-preview{grid-template-columns:1fr}}
 </style></head>
 <body><header><a class="studio-sign" href="#" aria-label="Explosive Designs Game Studio, back to top"><img src="edgs.png" alt="" width="48" height="48"><span class="studio-type">Explosive Designs<span>Game Studio</span></span></a><a href="#games">More games ↓</a></header>
 <main>
@@ -135,6 +142,16 @@ footer .studio-end em{font:italic 500 14px/1.45 system-ui,sans-serif;color:inher
 </div>
 <div class="setup"><div><h3>Set the phone in the slot</h3><p>Lay the phone flat, screen up, in the slot between the grips. This trainer fits portrait or landscape. For Back It Up! 0.5.0, use <b>portrait</b> with the top of the phone away from you. Check that it stays secure as the deck tilts.</p><h3>Find your center</h3><p>Rest both forearms on the pads and hold the grips. For tilt, tap <b>Calibrate</b> when prompted and hold steady for one second. Choose Play solo, pick a rig and course, then try Practice. You can also use touch.</p></div></div>
 </div></section>
+<section class="mode" id="tv-preview">
+<div><small>TV Lab · Preview 3</small><h2>Give the crowd a view</h2>
+<p>Drive from your phone. Let everyone else watch the trailer swing, the rain hit the freight yard and the boat fight the current on a widescreen camera.</p>
+<p>Choose Play on TV with a supported second display, or open the temporary spectator link on trusted Wi-Fi. Some connections only mirror the phone.</p>
+<div class="downloads"><a href="https://github.com/calke96861/Back-It-Up-Releases/releases/download/tv-lab-0.5.0-preview3/BackItUp-TVLab-0.5.0-arm64.apk">Android APK ↓</a><a href="https://github.com/calke96861/Back-It-Up-Releases/releases/download/tv-lab-0.5.0-preview3/BackItUp-TVLab-0.5.0-unsigned.ipa">Unsigned IPA ↓</a></div>
+<p>Separate app and saves. The iPhone build needs signing. One Mac disconnect check failed. Physical device checks are pending.</p>
+<a href="#install">Regular 0.5.0 downloads ↓</a></div>
+<div><video controls playsinline preload="none" poster="media/tv-preview/return.jpg" src="media/tv-preview/gameplay.mp4" aria-label="TV Lab spectator gameplay across four modes"></video>
+<p class="source">30 seconds · Silent Mac gameplay · <a href="media/tv-preview/gameplay.mp4">Open video</a></p>
+<div class="stills"><a href="media/tv-preview/launch.jpg"><img loading="lazy" width="1920" height="1080" src="media/tv-preview/launch.jpg" alt="Boat leaving the ramp"></a><a href="media/tv-preview/freight.jpg"><img loading="lazy" width="1920" height="1080" src="media/tv-preview/freight.jpg" alt="Freight trailer approaching the dock in rain"></a><a href="media/tv-preview/camp.jpg"><img loading="lazy" width="1920" height="1080" src="media/tv-preview/camp.jpg" alt="Trailer turning between the pines"></a><a href="media/tv-preview/return.jpg"><img loading="lazy" width="1920" height="1080" src="media/tv-preview/return.jpg" alt="Lining up with the trailer in a crosscurrent"></a></div></div></section>
 <section class="mode" id="return">
 <div><small>New in 0.5.0 · Solo</small>
 <h2>Bring Her Home</h2>

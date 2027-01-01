@@ -4,6 +4,19 @@
 
 [Hear Dockside Drift](https://calke96861.github.io/Back-It-Up-Releases/media/Dockside-Drift.mp3) · [Watch the animated intro](https://calke96861.github.io/Back-It-Up-Releases/) · [Explore the campsites](https://calke96861.github.io/Back-It-Up-Releases/#camp) · [Release notes](https://github.com/calke96861/Back-It-Up-Releases/releases/tag/v0.5.0)
 
+## Play on TV · Preview 3
+
+Drive on your phone while the crowd watches the action in widescreen. Use a supported second display or a temporary spectator link on trusted Wi-Fi. Some connections only mirror the phone.
+
+[Watch 30 seconds of Mac gameplay](https://calke96861.github.io/Back-It-Up-Releases/#tv-preview) · [Android APK](https://github.com/calke96861/Back-It-Up-Releases/releases/download/tv-lab-0.5.0-preview3/BackItUp-TVLab-0.5.0-arm64.apk) · [Unsigned iPhone IPA](https://github.com/calke96861/Back-It-Up-Releases/releases/download/tv-lab-0.5.0-preview3/BackItUp-TVLab-0.5.0-unsigned.ipa) · [Checksums](https://github.com/calke96861/Back-It-Up-Releases/releases/download/tv-lab-0.5.0-preview3/SHA256SUMS.txt)
+
+[![Florida launch](media/tv-preview/launch.jpg)](media/tv-preview/launch.jpg)
+| Midnight Freight | Campground Chaos | Bring Her Home |
+| --- | --- | --- |
+| ![Rain at the dock](media/tv-preview/freight.jpg) | ![Backing between pines](media/tv-preview/camp.jpg) | ![Crosscurrent pickup](media/tv-preview/return.jpg) |
+
+TV Lab has its own saves. Sign and provision the IPA before installing. One windowed Mac disconnect test failed and two offscreen repeats passed. Physical phone and TV testing is pending.
+
 ## Mobile playtest · 0.5.0
 
 - **[Android APK](https://github.com/calke96861/Back-It-Up-Releases/releases/download/v0.5.0/BackItUp-0.5.0-arm64.apk)** · Android 8 or later, ARM64. Debug-signed for playtesting. Open the downloaded file on your phone to install it.
